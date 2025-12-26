@@ -1,0 +1,697 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Weekend of AI — ACM ENSTAB</title>
+  <meta name="description" content="Official website of Weekend of AI, organized by ACM ENSTAB. Labs, slides, books, and curated AI resources." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Background glow -->
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Weekend of AI Home">
+      <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+
+      <!-- ACM Logo (bigger) -->
+      <img class="acm-logo" src="./assets/acm-logo.png" alt="ACM Logo" />
+
+      <div class="brand-text">
+        <span class="brand-title">Weekend of AI</span>
+        <span class="brand-sub">ACM ENSTAB • Official Website</span>
+      </div>
+    </a>
+
+    <nav class="nav">
+      <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+      <a href="#club"><i class="fa-solid fa-users"></i> About the Club</a>
+      <a href="#event"><i class="fa-solid fa-calendar-star"></i> About the Event</a>
+      <a class="nav-cta" href="#wai2"><i class="fa-solid fa-fire"></i> WAI 2.0</a>
+    </nav>
+
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </header>
+
+  <!-- Mobile menu -->
+  <div class="mobile-nav" id="mobileNav" hidden>
+    <a href="#home"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="#club"><i class="fa-solid fa-users"></i> About the Club</a>
+    <a href="#event"><i class="fa-solid fa-calendar-star"></i> About the Event</a>
+    <a href="#wai2"><i class="fa-solid fa-fire"></i> WAI 2.0</a>
+  </div>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section hero">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <div class="pill">
+            <i class="fa-solid fa-shield-heart"></i>
+            Official event hub • Organized by <b>ACM ENSTAB</b>
+          </div>
+
+          <h1>
+            Weekend of AI
+            <span class="gradient">learning, labs, and a community</span>
+            built for future engineers.
+          </h1>
+
+          <p class="lead">
+            A hands-on introduction to AI & Machine Learning through practical notebooks, workshops, and curated resources —
+            designed to keep students learning beyond the event.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn primary" href="#presentations">
+              <i class="fa-solid fa-compass"></i> Explore Materials
+            </a>
+            <a class="btn ghost" href="#event">
+              <i class="fa-solid fa-circle-info"></i> Learn More
+            </a>
+          </div>
+
+          <div class="stats">
+            <div class="stat">
+              <div class="stat-icon"><i class="fa-solid fa-flask"></i></div>
+              <div>
+                <div class="stat-num">Hands-on</div>
+                <div class="stat-label">Labs & notebooks</div>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-icon"><i class="fa-solid fa-chart-line"></i></div>
+              <div>
+                <div class="stat-num">Foundations</div>
+                <div class="stat-label">Stats + ML essentials</div>
+              </div>
+            </div>
+            <div class="stat">
+              <div class="stat-icon"><i class="fa-solid fa-book"></i></div>
+              <div>
+                <div class="stat-num">Curated</div>
+                <div class="stat-label">Books, tools, courses</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="glass-card">
+            <div class="card-head">
+              <h3><i class="fa-solid fa-layer-group"></i> Event Materials</h3>
+              <span class="badge">Quick Access</span>
+            </div>
+
+            <p class="muted" style="margin:12px 0 0;">
+              Everything you need in one place: workshop PDFs, Colab labs, curated external links, and the Drive book library.
+            </p>
+
+            <div class="quick-grid">
+              <a class="quick" href="#presentations">
+                <span class="quick-ic"><i class="fa-solid fa-file-pdf"></i></span>
+                <div>
+                  <b>Presentations</b>
+                  <div class="muted">Workshop PDFs</div>
+                </div>
+              </a>
+
+              <a class="quick" href="#labs">
+                <span class="quick-ic"><i class="fa-brands fa-google"></i></span>
+                <div>
+                  <b>Labs</b>
+                  <div class="muted">Open in Colab</div>
+                </div>
+              </a>
+
+              <a class="quick" href="#resources">
+                <span class="quick-ic"><i class="fa-solid fa-link"></i></span>
+                <div>
+                  <b>Resources</b>
+                  <div class="muted">External learning</div>
+                </div>
+              </a>
+
+              <a class="quick" href="#books">
+                <span class="quick-ic"><i class="fa-solid fa-book"></i></span>
+                <div>
+                  <b>Books</b>
+                  <div class="muted">Drive library</div>
+                </div>
+              </a>
+            </div>
+
+            <a class="btn full" href="#presentations">
+              <i class="fa-solid fa-arrow-right"></i> Jump to Materials
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT THE CLUB -->
+    <section id="club" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><i class="fa-solid fa-users-gear"></i> About ACM ENSTAB</h2>
+          <p class="muted">
+            A student chapter focused on building real skills, strong teams, and impactful tech culture.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-rocket"></i></div>
+            <h3>Mission</h3>
+            <p class="muted">
+              Empower students with practical engineering and computer science skills through events, workshops, and projects.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+            <h3>Community</h3>
+            <p class="muted">
+              A supportive space for beginners and advanced members to learn together, share knowledge, and build confidence.
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>Learning Culture</h3>
+            <p class="muted">
+              Training sessions designed by our departments to make learning structured, fun, and measurable.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT THE EVENT -->
+    <section id="event" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><i class="fa-solid fa-calendar-star"></i> About Weekend of AI</h2>
+          <p class="muted">
+            Weekend of AI is an ACM ENSTAB event created to give students a strong launchpad into AI and Machine Learning.
+          </p>
+        </div>
+
+        <div class="split">
+          <div class="panel">
+            <h3><i class="fa-solid fa-bullseye"></i> What you’ll learn</h3>
+            <ul class="list">
+              <li><i class="fa-solid fa-check"></i> Data analysis fundamentals</li>
+              <li><i class="fa-solid fa-check"></i> Probability & randomness intuition</li>
+              <li><i class="fa-solid fa-check"></i> Statistics foundations (Normal distribution, CLT)</li>
+              <li><i class="fa-solid fa-check"></i> Regression and evaluation</li>
+              <li><i class="fa-solid fa-check"></i> End-to-end ML pipeline mindset</li>
+            </ul>
+          </div>
+
+          <div class="panel">
+            <h3><i class="fa-solid fa-flask-vial"></i> Labs included</h3>
+            <div class="labs">
+              <div class="lab"><span class="lab-tag">LAB 0</span> Data Basics with Pandas</div>
+              <div class="lab"><span class="lab-tag">LAB 1</span> Probability & Randomness</div>
+              <div class="lab"><span class="lab-tag">LAB 2</span> Normal Distribution & CLT</div>
+              <div class="lab"><span class="lab-tag">LAB 3</span> Regression</div>
+              <div class="lab hot"><span class="lab-tag">Final</span> End-to-End ML Pipeline</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WAI 2.0 -->
+    <section id="wai2" class="section spotlight">
+      <div class="container">
+        <div class="spotlight-inner">
+          <div>
+            <div class="pill">
+              <i class="fa-solid fa-fire"></i>
+              Next edition • <b>Weekend of AI 2.0</b>
+            </div>
+
+            <h2>Weekend of AI 2.0 — Deep Learning is coming.</h2>
+            <p class="muted">
+              This time we go beyond classical ML: neural networks, backprop, modern architectures,
+              and the mindset behind deep learning systems.
+            </p>
+
+            <div class="teasers">
+              <div class="teaser">
+                <i class="fa-solid fa-brain"></i>
+                <div>
+                  <b>Neural Nets, explained right</b>
+                  <div class="muted">Intuition first, then implementation.</div>
+                </div>
+              </div>
+              <div class="teaser">
+                <i class="fa-solid fa-layer-group"></i>
+                <div>
+                  <b>From MLPs to CNNs</b>
+                  <div class="muted">See how architectures “think”.</div>
+                </div>
+              </div>
+              <div class="teaser">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <div>
+                  <b>Real training workflows</b>
+                  <div class="muted">Debugging, evaluation, and good practice.</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="alert">
+              <i class="fa-solid fa-bell"></i>
+              <span><b>Stay tuned:</b> date, speakers, and challenges will be revealed soon. The next edition will be bigger — and more hands-on.</span>
+            </div>
+          </div>
+
+          <div class="spotlight-card">
+            <div class="glass-card">
+              <div class="card-head">
+                <h3><i class="fa-solid fa-star"></i> What to expect</h3>
+                <span class="badge glow">WAI 2.0</span>
+              </div>
+
+              <div class="expect">
+                <div class="expect-item">
+                  <div class="expect-ic"><i class="fa-solid fa-terminal"></i></div>
+                  <div>
+                    <b>Code-heavy labs</b>
+                    <div class="muted">Train models, visualize learning.</div>
+                  </div>
+                </div>
+
+                <div class="expect-item">
+                  <div class="expect-ic"><i class="fa-solid fa-trophy"></i></div>
+                  <div>
+                    <b>Mini-challenges</b>
+                    <div class="muted">Compete, learn, improve.</div>
+                  </div>
+                </div>
+
+                <div class="expect-item">
+                  <div class="expect-ic"><i class="fa-solid fa-people-group"></i></div>
+                  <div>
+                    <b>Community energy</b>
+                    <div class="muted">Mentors + teamwork culture.</div>
+                  </div>
+                </div>
+              </div>
+
+              <a class="btn full primary" href="#footer">
+                <i class="fa-solid fa-share-nodes"></i> Follow ACM ENSTAB to get updates
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRESENTATIONS -->
+    <section id="presentations" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><i class="fa-solid fa-file-pdf"></i> Presentations (PDF)</h2>
+          <p class="muted">
+            Workshop slides and course presentations.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <h3>First Workshop</h3>
+            <p class="muted">Coming soon — we’ll add it right after upload.</p>
+            <a class="btn ghost" href="#">
+              <i class="fa-solid fa-hourglass-half"></i> Coming soon
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <h3>Second Workshop — Data and Destiny</h3>
+            <p class="muted">Statistics & probability foundations.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="./assets/presentations/Weekend of AI - Second Workshop.pdf">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open PDF
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <h3>Third Workshop — Machines That Predict</h3>
+            <p class="muted">Supervised learning + regression introduction.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="./assets/presentations/Machines That Predict (1).pdf">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open PDF
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-file-pdf"></i></div>
+            <h3>Fourth Workshop</h3>
+            <p class="muted">Coming soon — we’ll add it as soon as it’s ready.</p>
+            <a class="btn ghost" href="#">
+              <i class="fa-solid fa-hourglass-half"></i> Coming soon
+            </a>
+          </article>
+
+         
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h3>WAI 2.0 Slides</h3>
+            <p class="muted">Deep Learning slides will be published here first.</p>
+            <a class="btn ghost" href="#wai2">
+              <i class="fa-solid fa-fire"></i> Stay tuned
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LABS -->
+    <section id="labs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><i class="fa-brands fa-google"></i> Labs (Google Colab)</h2>
+          <p class="muted">
+            Open any lab instantly in Colab — no installation required.
+          </p>
+        </div>
+
+        <div class="panel">
+          <div class="labs">
+            <div class="lab">
+              <span class="lab-tag">LAB 0</span>
+              Data Basics with Pandas
+              <span class="spacer"></span>
+              <a class="btn small ghost" target="_blank" rel="noreferrer"
+                 href="https://colab.research.google.com/drive/1klI3XanCu1IUO2o8M3bZGD1iJ3SCmBwn">
+                <i class="fa-brands fa-google"></i> Open in Colab
+              </a>
+            </div>
+
+            <div class="lab">
+              <span class="lab-tag">LAB 1</span>
+              Probability & Randomness
+              <span class="spacer"></span>
+              <a class="btn small ghost" target="_blank" rel="noreferrer"
+                 href="https://colab.research.google.com/drive/103bqNltQJjKQFhBNXCAW2IQbdQov0sLr">
+                <i class="fa-brands fa-google"></i> Open in Colab
+              </a>
+            </div>
+
+            <div class="lab">
+              <span class="lab-tag">LAB 2</span>
+              Normal Distribution & Central Limit Theorem
+              <span class="spacer"></span>
+              <a class="btn small ghost" target="_blank" rel="noreferrer"
+                 href="https://colab.research.google.com/drive/159zCjE2zMIM3ujHLKIZ0aaaZq0jls0R2">
+                <i class="fa-brands fa-google"></i> Open in Colab
+              </a>
+            </div>
+
+            <div class="lab">
+              <span class="lab-tag">LAB 3</span>
+              Regression
+              <span class="spacer"></span>
+              <a class="btn small ghost" target="_blank" rel="noreferrer"
+                 href="https://colab.research.google.com/drive/1srDeLjzufg-8T3sEtYKPlmYB6M6dFh0F">
+                <i class="fa-brands fa-google"></i> Open in Colab
+              </a>
+            </div>
+
+            <div class="lab hot">
+              <span class="lab-tag">Final Lab</span>
+              End-to-End Machine Learning Pipeline
+              <span class="spacer"></span>
+              <a class="btn small primary" target="_blank" rel="noreferrer"
+                 href="https://colab.research.google.com/drive/1JZkkqFYaeg6EIiS5wBld6X-xuvOVFDnt">
+                <i class="fa-brands fa-google"></i> Open in Colab
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESOURCES -->
+    <section id="resources" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><i class="fa-solid fa-link"></i> External Resources</h2>
+          <p class="muted">
+            Curated links to keep learning after the event.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon"><i class="fa-brands fa-github"></i></div>
+            <h3>Microsoft — ML for Beginners</h3>
+            <p class="muted">A complete ML curriculum with lessons, notebooks, and projects.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="https://github.com/microsoft/ML-For-Beginners/tree/main">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-brands fa-youtube"></i></div>
+            <h3>YouTube Playlist</h3>
+            <p class="muted">A playlist to build ML intuition and consistency.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="https://www.youtube.com/watch?v=i_LwzRVP7bg&list=PPSV">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Watch
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <h3>CS50x — AI Week</h3>
+            <p class="muted">CS50 content introducing AI ideas and concepts.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="https://cs50.harvard.edu/x/weeks/ai/">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+            <h3>CS50 AI — Week 4</h3>
+            <p class="muted">A focused module from CS50’s AI course.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="https://cs50.harvard.edu/ai/weeks/4/">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Open
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-brands fa-youtube"></i></div>
+            <h3>Microsoft — AI & ML Playlist</h3>
+            <p class="muted">A structured playlist by Microsoft to support practice.</p>
+            <a class="btn ghost" target="_blank" rel="noreferrer"
+               href="https://www.youtube.com/playlist?list=PLlrxD0HtieHjNnGcZ1TWzPjKYWgfXSiWG">
+              <i class="fa-solid fa-arrow-up-right-from-square"></i> Watch
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-circle-plus"></i></div>
+            <h3>More resources soon</h3>
+            <p class="muted">We’ll keep updating this section with trusted links and tools.</p>
+            <a class="btn ghost" href="#wai2">
+              <i class="fa-solid fa-fire"></i> WAI 2.0 soon
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKS -->
+    <section id="books" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2><i class="fa-solid fa-book"></i> Books (Google Drive)</h2>
+          <p class="muted">
+            Recommended reading from Weekend of AI — open directly from Drive.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-book-open"></i></div>
+            <h3>Book Library</h3>
+
+            <div class="book-links">
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/1FPyGSHM9Vh3hcu6Vd4DD-Tj5P-e5yr8t/view?usp=sharing">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>Art of Data Science</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/1aiyBnQyXY8j23CZRGSkAuI1RUIUYoJo-/view?usp=drive_link">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>Intoduction to Statistical Learning</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/15O_AN6A1Wx-981MlK0pSgGeWCw8oO6Jb/view?usp=drive_link">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>Machine Learning</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/1UfDwgn_S8gJFK1M9lafGJAnDSu21yH8m/view?usp=drive_link">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>Mastering Machine Learning with Scikit-learn</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/1GqauKqrv4m05GMQVLfl9z-fDis4c8I2W/view?usp=drive_link">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>Mastering Python for Data Science</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/1eN9co8vwBzDDpvoLiXiW7bHEJwwxqwVP/view?usp=drive_link">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>Probability and Statistics for programmers</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+
+              <a class="book-link" target="_blank" rel="noreferrer"
+                 href="https://drive.google.com/file/d/1Jq9COwU1k6_6vANq38Ul-n08YUbstb74/view?usp=drive_link">
+                <i class="fa-brands fa-google-drive"></i>
+                <span>super-cheatsheet-machine-learning</span>
+                <i class="fa-solid fa-arrow-up-right-from-square book-out"></i>
+              </a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            <h3>How to use them</h3>
+            <p class="muted">
+              Don’t try to read everything. Pick <b>one</b> book and combine it with labs + practice.
+              Consistency wins.
+            </p>
+            <div class="note" style="margin-top:12px;">
+              <i class="fa-solid fa-circle-check"></i>
+              <span>Read → implement → review → repeat.</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-icon"><i class="fa-solid fa-fire"></i></div>
+            <h3>WAI 2.0 reading track</h3>
+            <p class="muted">
+              For Weekend of AI 2.0 (Deep Learning), we’ll publish an official reading track
+              to help everyone prepare.
+            </p>
+            <a class="btn ghost" href="#wai2">
+              <i class="fa-solid fa-arrow-right"></i> See WAI 2.0
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <span class="brand-mark"><i class="fa-solid fa-bolt"></i></span>
+          <img class="acm-logo footer-logo" src="./assets/acm-logo.png" alt="ACM Logo" />
+
+          <div>
+            <div class="footer-title">ACM ENSTAB</div>
+            <div class="muted">Weekend of AI — Official Website</div>
+          </div>
+        </div>
+        <p class="muted">
+          Educational content. Free to learn, modify, and share.
+        </p>
+      </div>
+
+      <div>
+        <h4>Social Media</h4>
+        <div class="social">
+          <a href="https://www.facebook.com/acmenstab" target="_blank" rel="noreferrer" aria-label="Facebook">
+            <i class="fa-brands fa-facebook"></i> Facebook
+          </a>
+          <a href="https://www.instagram.com/acm_enstab/" target="_blank" rel="noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+          <a href="https://www.linkedin.com/company/acm-ensta-borjcedria" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+          <a href="https://www.tiktok.com/@acm.enstab" target="_blank" rel="noreferrer" aria-label="TikTok">
+            <i class="fa-brands fa-tiktok"></i> TikTok
+          </a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="social">
+          <a href="mailto:acm@enstab.ucar.tn"><i class="fa-solid fa-envelope"></i> acm@enstab.ucar.tn</a>
+          <a href="#"><i class="fa-solid fa-location-dot"></i> ENSTAB, Tunisia</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      Developed by <b>ACM ENSTAB Training Department</b> 2025–2026
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu
+    const btn = document.querySelector(".nav-toggle");
+    const mobileNav = document.getElementById("mobileNav");
+
+    btn.addEventListener("click", () => {
+      const expanded = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", String(!expanded));
+      mobileNav.hidden = expanded;
+    });
+
+    // Close mobile nav on click
+    mobileNav.querySelectorAll("a").forEach(a => {
+      a.addEventListener("click", () => {
+        btn.setAttribute("aria-expanded", "false");
+        mobileNav.hidden = true;
+      });
+    });
+  </script>
+</body>
+</html>
